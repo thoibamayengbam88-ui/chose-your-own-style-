@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>index</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .hero {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        button {
+            background: black;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CHOSE YOUR OWN STYLE</h1>
+    <p>Wear Your Style</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>NEW COLLECTION</h2>
+    <p>Discover your perfect style.</p>
+    <button onclick="location.href='#shop'">
+        Shop Now
+    </button>
+</section>
+
+<h2 style="text-align:center;" id="shop">
+    Our Products
+</h2>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://placehold.co/300x300?text=T-Shirt"
+             alt="T-shirt">
+        <h3>Cool T-Shirt</h3>
+        <p>₹799</p>
+        <button onclick="alert('Added to cart!')">
+            Buy Now
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://www.beyours.in/cdn/shop/files/baby-pink-hoodie-flatlay_1200x1200_crop_center.jpg?v=1769173582"
+             alt="Hoodie">
+        <h3>Classic Hoodie</h3>
+        <p>₹1499</p>
+        <button onclick="alert('Added to cart!')">
+            Buy Now
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/300x300?text=Jeans"
+             alt="Jeans">
+        <h3>Blue Jeans</h3>
+        <p>₹1299</p>
+        <button onclick="alert('Added to cart!')">
+            Buy Now
+        </button>
+    </div>
+
+</section>
+
+<section id="about" style="text-align:center; padding:20px;">
+    <h2>About Us</h2>
+    <p>We bring you stylish clothes at affordable prices.</p>
+</section>
+
+<footer id="contact">
+    <p>Contact: stylehub@example.com</p>
+    <p>© 2026 STYLE HUB</p>
+</footer>
+
+</body>
+</html>
